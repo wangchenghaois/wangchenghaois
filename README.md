@@ -15,6 +15,6 @@
 
 ## 正在做的本地实验
 
-**[TraceForge](https://github.com/wangchenghaois/TraceForge)** 把两版缓存仿真批次表转换成可重置的 Agent SQL 任务。评分器用独立 Python 计算核对每个字段，并把同一条 SQL 放到变更表上复查：15 个标注样例中，换表复算把误收错例从 3/9 降到 0/9，6 个正确解全部保留。
+**[TraceForge](https://github.com/wangchenghaois/TraceForge)** 把两版缓存仿真批次表转换成可重置的 Agent SQL 任务。评分器用独立 Python 计算核对每个字段，并把同一条 SQL 放到变更表上复查：15 个标注样例中，换表复算把误收错例从 3/9 降到 0/9，6 个正确解全部保留。本地 Ollama 两个模型共 6 次工具调用基线中 1 次完全通过，失败轨迹和评分都可回放。
 
 **KVReplay** 回放多轮请求，比较缓存策略与容量。当前进度为 CPU 仿真，计划逐请求和真实 SGLang 服务核对。
